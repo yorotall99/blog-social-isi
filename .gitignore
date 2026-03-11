@@ -1,0 +1,13 @@
+# Dépendances (Le plus important à ignorer !)
+node_modules/
+frontend/node_modules/
+
+# Python / Backend
+backend/__pycache__/
+backend/*.pyc
+backend/database.db
+
+# Build et Systèmes
+frontend/build/
+.DS_Store
+.env
